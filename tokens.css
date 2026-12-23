@@ -1,0 +1,30 @@
+@font-face { font-family: "Rozha One"; src: url(fonts/rozha-one-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hind"; src: url(fonts/hind-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hind"; src: url(fonts/hind-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Hind"; src: url(fonts/hind-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root {
+  color-scheme: light;
+  --font-display: "Rozha One", "Bodoni 72", Didot, serif;
+  --font-body: "Hind", "Noto Sans", sans-serif;
+  --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.3125rem; --text-xl: 1.75rem; --text-2xl: 2.5rem;
+  --text-name: clamp(3rem, 7.6vw, 7.5rem); --text-packet: clamp(2.75rem, 5.4vw, 5.75rem);
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px; --s7: 64px;
+  --edge: clamp(16px, 2.6vw, 40px); --bar: 64px; --tab: 52px; --radius: 6px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1); --quick: 160ms; --move: 620ms;
+  --leaf-1: #2f6b2f; --leaf-2: #4d8a3a; --leaf-3: #6d9a63; --leaf-4: #24523a; --stem: #3f6f35; --soil: #4a2c1c; --soil-2: #6a4127; --dry: #a08a52;
+  --sky-winter: #cfe0ea; --sky-spring: #bfe3f5; --sky-summer: #ffe2a0; --sky-rain: #b7cfc6; --sky-autumn: #f6d3b0;
+  --garden-ink: #1c2417; --photo-ink: #fffdf6; --scrim: rgb(0 0 0 / 0.5);
+  --bloom: #ff7a1a; --ink: #331300; --scheme: light;
+}
+[data-flower="gypsophila"] { --bloom: #eaf1e4; --ink: #17301c; --scheme: light; }
+[data-flower="alyssum"] { --bloom: #7426ab; --ink: #fbf0ff; --scheme: dark; }
+[data-flower="lupin"] { --bloom: #3a35b4; --ink: #f1f1ff; --scheme: dark; }
+[data-flower="oregano"] { --bloom: #cba0de; --ink: #2b0f38; --scheme: light; }
+[data-flower="cosmos-sensation"] { --bloom: #f3a8e1; --ink: #3b0a32; --scheme: light; }
+[data-flower="phlox"] { --bloom: #d80d50; --ink: #fff2f6; --scheme: dark; }
+[data-flower="clarkia"] { --bloom: #b81680; --ink: #fff0fa; --scheme: dark; }
+[data-flower="amaranthus"] { --bloom: #8d0d2b; --ink: #ffeaee; --scheme: dark; }
+[data-flower="mesembryanthemum"] { --bloom: #ff7466; --ink: #350a0c; --scheme: light; }
+[data-flower="antirrhinum"] { --bloom: #ff7a1a; --ink: #331300; --scheme: light; }
+[data-flower="cosmos-bright"] { --bloom: #ffa310; --ink: #331c00; --scheme: light; }
+[data-flower="poppy"] { --bloom: #ffd90f; --ink: #332800; --scheme: light; }

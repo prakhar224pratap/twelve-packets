@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twelve Packets</title>
+<meta name="description" content="Twelve packets of flower seeds: what is inside, when to sow them, and the garden they could become.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Twelve Packets">
+<meta property="og:description" content="Twelve packets of flower seeds, and the garden they could become.">
+<meta property="og:url" content="https://prakhar224pratap.github.io/twelve-packets/">
+<meta property="og:image" content="https://prakhar224pratap.github.io/twelve-packets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/rozha-one-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-flower="antirrhinum">
+<header class="bar">
+  <a class="brand" href="#/">Twelve Packets</a>
+  <nav aria-label="Views"><a class="link" href="#/" data-go="packets">Packets</a><a class="link" href="#/garden" data-go="garden">Garden</a></nav>
+  <div class="sort" role="group" aria-label="Arrange the packets"><span>Arrange by</span><button class="link" type="button" data-sort="colour" aria-pressed="true">colour</button><button class="link" type="button" data-sort="height" aria-pressed="false">height</button><button class="link" type="button" data-sort="sow" aria-pressed="false">what to sow next</button></div>
+  <button class="link about-open" type="button">About</button>
+</header>
+<main>
+  <section class="packets">
+    <div class="band"><h1>Twelve Packets</h1><p aria-live="polite"></p></div>
+    <ul class="rack"></ul>
+  </section>
+  <section class="packet" hidden>
+    <figure class="stage"><img src="photos/antirrhinum-1-s.webp" alt=""><canvas aria-hidden="true" style="opacity:0"></canvas><div class="shots"></div></figure>
+    <div class="facts">
+      <div><h1></h1><p class="latin"></p></div>
+      <p class="say"></p>
+      <dl class="nums"></dl>
+      <div><p>Good months to sow</p><ul class="year"></ul></div>
+      <p class="how"></p>
+      <div><p class="status" aria-live="polite"></p><div class="actions"><button class="main sow" type="button"></button><label class="date" hidden>Sown on <input type="date"></label></div></div>
+      <nav class="turn" aria-label="Other packets"><a class="link prev" href="#/"></a><a class="link next" href="#/"></a></nav>
+    </div>
+  </section>
+  <section class="garden" hidden>
+    <canvas aria-hidden="true"></canvas>
+    <div class="when"><h1></h1><p></p></div>
+    <ul class="plots"></ul>
+    <div class="scrub"><button class="play" type="button">Grow</button><input type="range" min="0" max="364" value="0" aria-label="Day of the year"><ul class="months" aria-hidden="true"></ul></div>
+  </section>
+</main>
+<dialog class="about" aria-labelledby="about-h">
+  <h2 id="about-h">About these packets</h2>
+  <p>Seed counts, heights, sprouting times and most flowering times come from the seller, Organic Bazar. For snapdragon, lupin, phlox and mountain garland the days to flower are estimates.</p>
+  <p>Sowing months are chosen for the plains of north India, where October and November are best for winter flowers and December is late but still possible. The garden assumes winter flowers finish when the heat arrives, about the end of April. Treat its dates as a guide, not a promise. Blooms are drawn larger than life.</p>
+  <p>What you mark as sown is saved only in this browser.</p>
+  <h3>Photographs</h3>
+  <p>All are free to share under the licence shown. They were resized, and one flower from each set was cut out for the garden. Lupin photo 2 is a close relative, the garden lupin.</p>
+  <ul></ul>
+  <button class="main" type="button">Close</button>
+</dialog>
+<noscript><p>This app needs JavaScript. The packets are: baby’s breath, sweet alyssum, lupin, oregano, garden cosmos, phlox, mountain garland, love-lies-bleeding, Livingstone daisy, snapdragon, sulphur cosmos and California poppy.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
